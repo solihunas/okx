@@ -1,5 +1,5 @@
 {
-  "updated": 1798038123513,
+  "updated": 1798058092582,
   "note": "Static JSON updated every 15 min by GitHub Actions. No JavaScript needed.",
   "endpoints": {
     "tickers": "https://solihunas.github.io/okx/data/tickers.json",
@@ -7,14 +7,7 @@
     "index": "https://solihunas.github.io/okx/data/index.json"
   },
   "available_candles": {
-    "PEPE-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "OKB-USDT": [
+    "STRK-USDT": [
       "5m",
       "15m",
       "1H",
@@ -28,13 +21,6 @@
       "4H",
       "1D"
     ],
-    "UNI-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
     "ENA-USDT": [
       "5m",
       "15m",
@@ -42,7 +28,14 @@
       "4H",
       "1D"
     ],
-    "LIT-USDT": [
+    "OKB-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "UNI-USDT": [
       "5m",
       "15m",
       "1H",
@@ -56,28 +49,14 @@
       "4H",
       "1D"
     ],
+    "LIT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "USDG-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "ONDO-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "LTC-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "TAO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -91,7 +70,14 @@
       "4H",
       "1D"
     ],
-    "SUI-USDT": [
+    "PUMP-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "TAO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -105,7 +91,7 @@
       "4H",
       "1D"
     ],
-    "XCRCL-USDT": [
+    "LTC-USDT": [
       "5m",
       "15m",
       "1H",
@@ -119,21 +105,14 @@
       "4H",
       "1D"
     ],
-    "XSOXL-USDT": [
+    "SUI-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "PUMP-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "ADA-USDT": [
+    "ONDO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -147,21 +126,28 @@
       "4H",
       "1D"
     ],
+    "ADA-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XCRCL-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XSOXL-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "XGOOGL-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "LINK-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "FIL-USDT": [
       "5m",
       "15m",
       "1H",
@@ -175,14 +161,14 @@
       "4H",
       "1D"
     ],
-    "PONS-USDT": [
+    "GRAM-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "RLUSD-USDT": [
+    "PONS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -196,14 +182,7 @@
       "4H",
       "1D"
     ],
-    "GRAM-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "MON-USDT": [
+    "LINK-USDT": [
       "5m",
       "15m",
       "1H",
@@ -211,6 +190,20 @@
       "1D"
     ],
     "TRUMP-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "FIL-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "MON-USDT": [
       "5m",
       "15m",
       "1H",
@@ -238,7 +231,7 @@
       "4H",
       "1D"
     ],
-    "ALGO-USDT": [
+    "XSOXS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -252,21 +245,7 @@
       "4H",
       "1D"
     ],
-    "OP-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XANT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "RESOLV-USDT": [
+    "XSPCX-USDT": [
       "5m",
       "15m",
       "1H",
@@ -280,14 +259,14 @@
       "4H",
       "1D"
     ],
-    "XSOXS-USDT": [
+    "XANT-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "CC-USDT": [
+    "RLUSD-USDT": [
       "5m",
       "15m",
       "1H",
@@ -301,28 +280,7 @@
       "4H",
       "1D"
     ],
-    "AVAX-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XSNDK-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "PROS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "ZRO-USDT": [
+    "ALGO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -336,7 +294,14 @@
       "4H",
       "1D"
     ],
-    "XMU-USDT": [
+    "OP-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "ZRO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -350,7 +315,14 @@
       "4H",
       "1D"
     ],
-    "XSPCX-USDT": [
+    "XSNDK-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "AVAX-USDT": [
       "5m",
       "15m",
       "1H",
@@ -364,7 +336,7 @@
       "4H",
       "1D"
     ],
-    "MMT-USDT": [
+    "PROS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -378,14 +350,28 @@
       "4H",
       "1D"
     ],
-    "DOT-USDT": [
+    "MMT-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "STETH-USDT": [
+    "CC-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XMU-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "DOT-USDT": [
       "5m",
       "15m",
       "1H",
@@ -399,21 +385,7 @@
       "4H",
       "1D"
     ],
-    "ATOM-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "APT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "CHZ-USDT": [
+    "STETH-USDT": [
       "5m",
       "15m",
       "1H",
@@ -427,7 +399,7 @@
       "4H",
       "1D"
     ],
-    "ETC-USDT": [
+    "XINTC-USDT": [
       "5m",
       "15m",
       "1H",
@@ -441,6 +413,20 @@
       "4H",
       "1D"
     ],
+    "CHZ-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "APT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "BETH-USDT": [
       "5m",
       "15m",
@@ -448,21 +434,7 @@
       "4H",
       "1D"
     ],
-    "MORPHO-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XINTC-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "PI-USDT": [
+    "ETC-USDT": [
       "5m",
       "15m",
       "1H",
@@ -476,28 +448,7 @@
       "4H",
       "1D"
     ],
-    "INJ-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "STX-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "POL-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XSKHY-USDT": [
+    "PI-USDT": [
       "5m",
       "15m",
       "1H",
@@ -511,42 +462,7 @@
       "4H",
       "1D"
     ],
-    "KAT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "USDS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "RENDER-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "MEME-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "ALLO-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "GALFT-USDT": [
+    "INJ-USDT": [
       "5m",
       "15m",
       "1H",
@@ -560,6 +476,13 @@
       "4H",
       "1D"
     ],
+    "USDS-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "PAXG-USDT": [
       "5m",
       "15m",
@@ -567,14 +490,49 @@
       "4H",
       "1D"
     ],
-    "IOTA-USDT": [
+    "RENDER-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XTSLA-USDT": [
+    "ALLO-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "ATOM-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "GALFT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "MORPHO-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XSKHY-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "KAT-USDT": [
       "5m",
       "15m",
       "1H",
@@ -582,6 +540,13 @@
       "1D"
     ],
     "CRV-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "IOTA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -602,49 +567,7 @@
       "4H",
       "1D"
     ],
-    "XSPY-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "USD1-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "CT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "DOS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "GRASS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "DASH-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "GALA-USDT": [
+    "STX-USDT": [
       "5m",
       "15m",
       "1H",
@@ -658,21 +581,42 @@
       "4H",
       "1D"
     ],
-    "BASED-USDT": [
+    "MEME-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "W-USDT": [
+    "XTSLA-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "PENGU-USDT": [
+    "DASH-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "RESOLV-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "CT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XSPY-USDT": [
       "5m",
       "15m",
       "1H",
@@ -686,14 +630,7 @@
       "4H",
       "1D"
     ],
-    "ZAMA-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "RE-USDT": [
+    "DOS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -707,35 +644,35 @@
       "4H",
       "1D"
     ],
-    "XDP-USDT": [
+    "PENGU-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XTQQQ-USDT": [
+    "BASED-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "BIGTIME-USDT": [
+    "RE-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "DYDX-USDT": [
+    "GRASS-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XAVGO-USDT": [
+    "POL-USDT": [
       "5m",
       "15m",
       "1H",
@@ -749,6 +686,27 @@
       "4H",
       "1D"
     ],
+    "XTQQQ-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "JUP-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "BIGTIME-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "PENDLE-USDT": [
       "5m",
       "15m",
@@ -756,14 +714,14 @@
       "4H",
       "1D"
     ],
-    "TIA-USDT": [
+    "DYDX-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "DOOD-USDT": [
+    "ZK-USDT": [
       "5m",
       "15m",
       "1H",
@@ -784,14 +742,14 @@
       "4H",
       "1D"
     ],
-    "ZK-USDT": [
+    "XAVGO-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "CRO-USDT": [
+    "TIA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -805,14 +763,7 @@
       "4H",
       "1D"
     ],
-    "JUP-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XTSM-USDT": [
+    "DOOD-USDT": [
       "5m",
       "15m",
       "1H",
@@ -826,7 +777,7 @@
       "4H",
       "1D"
     ],
-    "ZBCN-USDT": [
+    "ZETA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -840,14 +791,14 @@
       "4H",
       "1D"
     ],
-    "BONK-USDT": [
+    "GALA-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "MINA-USDT": [
+    "ZBCN-USDT": [
       "5m",
       "15m",
       "1H",
@@ -861,98 +812,14 @@
       "4H",
       "1D"
     ],
-    "ZEN-USDT": [
+    "XTSM-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "EDGE-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "LDO-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "CP-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "ENS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "LAYER-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "MEGA-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "EIGEN-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "SEI-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "WET-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XXIAOMI-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "APE-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "NOT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "PYTH-USDT": [
+    "ZAMA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -966,14 +833,28 @@
       "4H",
       "1D"
     ],
-    "AVNT-USDT": [
+    "EIGEN-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XMRVL-USDT": [
+    "CRO-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "LDO-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "MEGA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -987,49 +868,28 @@
       "4H",
       "1D"
     ],
-    "ROBO-USDT": [
+    "APE-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "IRYS-USDT": [
+    "WET-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "ZETA-USDT": [
+    "W-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "AEON-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "SAND-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XAAPL-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "LINEA-USDT": [
+    "AVNT-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1043,49 +903,70 @@
       "4H",
       "1D"
     ],
-    "BARD-USDT": [
+    "ZEN-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "AI-USDT": [
+    "XXIAOMI-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "HUMA-USDT": [
+    "MINA-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "FLR-USDT": [
+    "BONK-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "BABY-USDT": [
+    "ENS-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "PHA-USDT": [
+    "SEI-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "GRVT-USDT": [
+    "EDGE-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "PYTH-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "NOT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "ROBO-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1099,84 +980,35 @@
       "4H",
       "1D"
     ],
-    "FOGO-USDT": [
+    "GRVT-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "MOODENG-USDT": [
+    "XMRVL-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "CSPR-USDT": [
+    "FLR-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XSNXX-USDT": [
+    "IRYS-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "SENT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "KITE-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "PARTI-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XEWY-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "BOME-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "AXS-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "BLUR-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "API3-USDT": [
+    "XDP-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1190,91 +1022,112 @@
       "4H",
       "1D"
     ],
-    "BERA-USDT": [
+    "AEON-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "CHIP-USDT": [
+    "XEWY-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "PYUSD-USDT": [
+    "SAND-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "JITOSOL-USDT": [
+    "LAYER-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "BRL1-USDT": [
+    "XSNXX-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "XSTRC-USDT": [
+    "BABY-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "A-USDT": [
+    "LINEA-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "SATS-USDT": [
+    "FOGO-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "MEW-USDT": [
+    "CP-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "NES-USDT": [
+    "CSPR-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "SPACE-USDT": [
+    "BOME-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "IMX-USDT": [
+    "BLUR-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "VELO-USDT": [
+    "SENT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "PARTI-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "AI-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "AXS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1288,6 +1141,76 @@
       "4H",
       "1D"
     ],
+    "XUSAR-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "KITE-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "API3-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "MOODENG-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "BARD-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "PYUSD-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "PHA-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "HUMA-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "SPACE-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "KMNO-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "XCOIN-USDT": [
       "5m",
       "15m",
@@ -1295,14 +1218,49 @@
       "4H",
       "1D"
     ],
-    "OKSOL-USDT": [
+    "XGPRO-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "ATH-USDT": [
+    "A-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XAAPL-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "MEW-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "SATS-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "CHIP-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "XCYPH-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1316,7 +1274,49 @@
       "4H",
       "1D"
     ],
+    "NES-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "LAT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "IMX-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "EGLD-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "OKSOL-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "SLX-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "JITOSOL-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1337,7 +1337,21 @@
       "4H",
       "1D"
     ],
-    "SLX-USDT": [
+    "BAT-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "BRL1-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
+    "BERA-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1351,28 +1365,14 @@
       "4H",
       "1D"
     ],
-    "LAT-USDT": [
+    "XMINIMAX-USDT": [
       "5m",
       "15m",
       "1H",
       "4H",
       "1D"
     ],
-    "BAT-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "KMNO-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "XCYPH-USDT": [
+    "XCBRS-USDT": [
       "5m",
       "15m",
       "1H",
@@ -1386,6 +1386,13 @@
       "4H",
       "1D"
     ],
+    "YB-USDT": [
+      "5m",
+      "15m",
+      "1H",
+      "4H",
+      "1D"
+    ],
     "CARDS-USDT": [
       "5m",
       "15m",
@@ -1393,14 +1400,7 @@
       "4H",
       "1D"
     ],
-    "PEOPLE-USDT": [
-      "5m",
-      "15m",
-      "1H",
-      "4H",
-      "1D"
-    ],
-    "YB-USDT": [
+    "OL-USDT": [
       "5m",
       "15m",
       "1H",
